@@ -1,0 +1,17 @@
+Admin -
+manmohit@thexyzstudio.com
+Developer@012
+
+Employee - 
+john@employeehub.com
+Test@12345
+
+Employee - 
+jatinverma@gmail.com
+Developer@012
+
+
+HR -
+harshsingla@gmail.com
+Test@12345
+
