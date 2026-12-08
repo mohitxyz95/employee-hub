@@ -5,6 +5,9 @@ filter.lfs.process=git-lfs filter-process
 filter.lfs.required=true
 http.sslbackend=schannel
 core.autocrlf=true
+
+
+
 core.fscache=true
 core.symlinks=false
 pull.rebase=false
